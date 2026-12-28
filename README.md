@@ -84,8 +84,6 @@ This tells you the camera follows its instructions. It says nothing about how a 
 - **Add grain.** I looked for a grain engine in the firmware and didn't find one.
 - **Shift the white balance.** The looks sit on top of whatever white balance the camera is using.
 
-I haven't tested video. I also haven't measured daylight scenes, skin tones, strong greens, blues and reds, black and white looks, or the other 61 rolls.
-
 If you want the technical side, read [How it works](docs/how-it-works.md).
 
 ## Will it work on mine?
