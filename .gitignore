@@ -1,0 +1,14 @@
+# Panasonic firmware and anything built from it must never be committed
+*.bin
+*.BIN
+*.upd
+*.UPD
+*.AHX
+gf3-files/
+lumix_fw_tool.mjs
+__pycache__/
+# Camera backups: they hold data that belongs to one camera
+GF3U.TXT
+GF3F.TXT
+EEPROM*.txt
+.DS_Store
