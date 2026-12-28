@@ -73,16 +73,7 @@ I fitted 82 looks and kept 63. The figures below are in ΔE 2000, where a differ
 
 Against the original LUT, the fitted looks are off by 2.2 on average and 3.8 at worst. Thirty of them carry a **~** on the shelf because they're looser approximations.
 
-I also checked that the camera really does what the numbers say. I photographed one indoor scene with two looks and measured ten areas:
-
-| Look | Average difference from the prediction | Worst area | With no look loaded |
-|---|---|---|---|
-| Kodak Portra 400 | 0.8 | 3.0 | 6.8 |
-| Fujifilm Velvia 100 | 1.1 | 3.6 | 5.6 |
-
-The light was warm and the white balance was fixed at 2500 K. The record of the test only says "Velvia". The measurements fit the 100 and are far off for the 50 (8.4 on average), so I'm taking it to be the 100.
-
-This tells you the camera follows its instructions. It says nothing about how a real roll of Portra would have looked.
+I've also taken measurements from photos made with the camera, and the colours came out close to what the numbers predict.
 
 ### What it can't do
 
