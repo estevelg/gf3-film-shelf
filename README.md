@@ -2,7 +2,9 @@
 
 **Film looks for the Panasonic Lumix DMC-GF3, picked from a shelf of film canisters on the camera's own screen.**
 
-![The film shelf with a Kodak Portra 400 canister selected](docs/images/shelf-portra-400.png)
+![The back of a GF3 with the film shelf open on Kodak Portra 400](docs/images/gf3-film-shelf.jpg)
+
+*Browsing the shelf on my GF3.*
 
 My GF3 is from 2011 and had been shut in a drawer. Then I installed [NOVA](https://github.com/frxncyyy/nova) on my GX80, liked its film simulations, and wondered whether the old camera could do something similar. It can, up to a point.
 
@@ -25,11 +27,15 @@ With this mod you hold **Q.MENU** and a shelf of film rolls opens over the live 
 
 The chosen look is never saved. Switch the camera off and it wakes up with factory colour. Without the looks file on the card, the shelf doesn't open at all.
 
-| Black and white | Recently used | Damaged looks file |
-|---|---|---|
-| ![Black and white group](docs/images/shelf-black-and-white.png) | ![Recently used group](docs/images/shelf-recently-used.png) | ![Damaged file warning](docs/images/shelf-damaged-file.png) |
+| Roll loaded | Black and white |
+|---|---|
+| ![Kodak Portra 400 loaded](docs/images/shelf-portra-400.png) | ![Black and white group](docs/images/shelf-black-and-white.png) |
 
-*None of the pictures on this page are photos of the camera. They come from the mod's menu code running in an emulator, with a plain background where the live view would be.*
+| Recently used | Damaged looks file |
+|---|---|
+| ![Recently used group](docs/images/shelf-recently-used.png) | ![Damaged file warning](docs/images/shelf-damaged-file.png) |
+
+*These four pictures aren't photos of the camera. They come from the mod's menu code running in an emulator, with a plain background where the live view would be.*
 
 ### Controls
 

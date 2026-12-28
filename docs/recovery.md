@@ -73,7 +73,7 @@ The mod's code stays in a part of the memory that was empty, but nothing calls i
 | It rejects an invalid file and starts normally | Yes | Yes |
 | Restoring a different block to its original contents | Yes | Yes |
 | Flashing `neutral.bin` | Yes, but not over the menu | Yes, also over the menu |
-| Flashing `menu.bin` | Yes, over an earlier version of the menu. Over `neutral.bin`, as in step 3, only that earlier version has been flashed | Yes |
+| Flashing `menu.bin` | Yes, over the previous version of the menu. Over `neutral.bin`, as in step 3, only an earlier version has been flashed | Yes |
 | Flashing `restore-hook.bin` | **No** | Yes |
 | Recovering a camera that doesn't start | **No** | Yes |
 

@@ -45,7 +45,7 @@ The results go into a new folder, `gf3-files`. The program checks that your firm
 |---|---|
 | `neutral.bin` | `b65addc6d1ed765d562abbf67f268a2b3853d912fa4366e41765034d4d733330` |
 | `hook.bin` | `abce65c15ab6b8501d14579f45874c7d81ac909a82ab4f535294195a41a23f25` |
-| `menu.bin` | `2a16785b9fbe755196a882c63ae1254390669e961c8472c9706b92dc393be924` |
+| `menu.bin` | `0528d47608ddbff7a140f030d2c5822bce6ba8f257921177410851477036a6ef` |
 | `restore-hook.bin` | `47a0c36a76e5e74511bfc2f1ce805e94d92e1ad003a37c4fc5a7313b46cf985e` |
 | `GF3LOOKS.BIN` | `5b2693a32a19cd339c67a8a8b1300be11e674fe90501a3b654ef774897eb20d9` |
 
