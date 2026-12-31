@@ -15,8 +15,9 @@ Read this **before** installing. [Build the files](install.md#build-the-files) f
 
 | What happened | What to do |
 |---|---|
-| **Step 1:** anything odd, or it was interrupted | Flash nothing. Don't go on to step 2 |
+| **Step 1:** anything odd, it was interrupted, or the camera only started after you switched it on again | Flash nothing. Don't go on to step 2 |
 | **Step 2:** it was interrupted, doesn't start, restarts by itself or the screen looks wrong | Flash **`restore-hook.bin`** |
+| **Step 2:** the screen stayed black for the full 5 minutes and nothing interrupted it, but you switched the camera on again anyway, and now everything works | Flash nothing while it keeps working. You can't tell whether the hook was written, so don't repeat step 2 and don't go on to step 3. Remove the battery, then move the switch to OFF, and delete `GF3.upd` from the card. If the camera later hangs, doesn't start or looks wrong, flash **`restore-hook.bin`**. If you haven't switched it on again, don't do it to find out: use the row above |
 | **Step 2:** it starts, but Q.MENU or another menu hangs, even days later | Flash **`restore-hook.bin`** |
 | **Step 3:** it was interrupted, hangs, restarts or a menu looks wrong | Flash **`neutral.bin`**. If it was interrupted, flash it directly: don't open Q.MENU to test first. If that doesn't fix it, flash `restore-hook.bin` |
 | **Step 3:** the camera doesn't start | Flash nothing. Leave the battery out. I don't expect this to happen, and I have no tested answer for it |

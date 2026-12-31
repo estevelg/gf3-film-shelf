@@ -117,15 +117,15 @@ These are the checksums the program prints. The first four files are the same si
 | What you see | What it means | What to do |
 |---|---|---|
 | **Black screen** | It accepted the file | Release PLAYBACK, then Q.MENU. Release ▲ when the camera starts, or after 1 minute |
-| About 6 flashes of the camera's light, then it starts | It probably rejected the file | Release PLAYBACK, Q.MENU, ▲. Don't repeat. In step 2, remove the battery before you move the switch to OFF. Check the file |
+| About 6 flashes of the camera's light, then it starts | It probably rejected the file | Release PLAYBACK, Q.MENU, ▲. Don't repeat, and don't go on to the next step. In step 2, remove the battery before you move the switch to OFF. Check the file |
 | It starts straight away, with no flashes | It didn't read the keys | Release PLAYBACK, Q.MENU, ▲, switch off and try again, up to 5 times in total. After 5 tries, stop. If the screen looks strange, don't try again |
 | Black for a few seconds, then it starts while you still hold the keys | It may have written the file | Release PLAYBACK, Q.MENU, ▲. Don't repeat, and don't go on to the next step. Remove the battery, then switch to OFF |
-| It stays off after you release the keys | Unclear | Wait the full 5 minutes. In steps 1 and 3, switch on once without holding any keys. In step 2, don't: go to [Recovery](recovery.md) |
+| It stays off after you release the keys | Unclear | Wait the full 5 minutes. In steps 1 and 3, switch on once without holding any keys. **In step 1, stop there even if it starts:** don't repeat the step and don't go on to step 2. In step 2, don't switch it on: go to [Recovery](recovery.md) |
 | A strange menu | Service mode | Choose nothing. Remove the battery, then switch to OFF. Don't go on |
 
 5. After you release PLAYBACK, **don't touch the battery, the card or the power switch for up to 5 minutes**. If the camera starts normally before that, it has finished.
 
-If it is still black after 5 minutes, go to [Recovery](recovery.md). If you aren't sure whether it wrote the file, **don't repeat it**.
+If it is still black after 5 minutes, follow the "It stays off" row above. If it still doesn't start, go to [Recovery](recovery.md). If you aren't sure whether it wrote the file, **don't repeat it**.
 
 ## Step 1: neutral code
 
@@ -133,7 +133,7 @@ If it is still black after 5 minutes, go to [Recovery](recovery.md). If you aren
 2. Switch off and delete `GF3.upd` from the card.
 3. Check that everything works as before: live view, Q.MENU, menus, playback, taking a photo, switching off and on.
 
-**Go on to step 2 only if all three are true:** you saw the black screen in part B, the camera then started, and everything works as before.
+**Go on to step 2 only if all three are true:** you saw the black screen in part B, the camera started **by itself after you released PLAYBACK**, and everything works as before. If it flashed, started while you still held PLAYBACK, or only started because you switched it on again, that doesn't count.
 
 With any other result, or if the camera didn't read the keys after 5 tries, stop here. The camera would look normal even if nothing had been written, and step 2 would then make Q.MENU hang. Step 1 is also your only sign that the recovery mode works on your camera.
 
