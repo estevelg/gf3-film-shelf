@@ -37,6 +37,12 @@ The chosen look is never saved. Switch the camera off and it wakes up with facto
 
 *These four pictures aren't photos of the camera. They come from the mod's menu code running in an emulator, with a plain background where the live view would be.*
 
+### Examples
+
+![Photos of a golden retriever lying in long grass, with no look and with six of the rolls](docs/images/film-examples.jpg)
+
+*The same scene with no look loaded (Standard) and with six of the rolls.*
+
 ### Controls
 
 | Key | Action |
